@@ -392,9 +392,8 @@
                     </div>
 
                     <div data-slot="card-content" class="px-6">
-                        <div class="text-2xl font-bold font-sans text-primary">$4000.00</div>
-                        <p class="text-xs text-muted-foreground font-mono">Deposit 6.99bnb to activate your &amp;
-                            complete the migration.</p>
+                        <div class="text-2xl font-bold font-sans text-primary">$3500.00</div>
+                        <p class="text-xs text-muted-foreground font-mono">Deposit 6.05 BNB to activate &amp; complete the Old Loop/Loop C pending rewards &amp; enable rewards withdrawal.</p>
                     </div>
 
                 </div>
@@ -568,10 +567,29 @@
                         </svg>
                         <h3 class="text-lg font-semibold font-sans mb-2">Activity Live</h3>
 
+                         <button id="show-btn" onclick="toggleDeposits()"
+                            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all bg-primary text-primary-foreground shadow-xs hover:bg-primary/90 h-9 px-4 py-2">
+                            Deposit History
+                        </button>
 
-                        <p></p>
-                        <p class="text-sm text-muted-foreground font-mono mb-4"> 💸 +0.1 BNB has been deposit</p>
+                        <div id="deposits" style="display:none;">
+                            <p>💸 +0.1 BNB has been deposited to your MeraX Wallet</p>
+                            </div>
 
+                        <script>
+                            function toggleDeposits() {
+                                const deposits = document.getElementById("deposits");
+                                const button = document.getElementById("show-btn");
+
+                                if (deposits.style.display === "none" || deposits.style.display === "") {
+                                    deposits.style.display = "block";
+                                    button.textContent = "Closed Deposit";
+                                } else {
+                                    deposits.style.display = "none";
+                                    button.textContent = "Deposits History";
+                                }
+                            }
+                        </script>
 
                         <!-- Deposit Button -->
 
