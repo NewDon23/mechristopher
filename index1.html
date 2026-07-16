@@ -324,7 +324,7 @@
                         // Generate new random values every 30 seconds
                         function updateAmounts() {
                             // Start from around 7,000.06 and randomize slightly
-                            usdAmountValue = (15118.06).toFixed(2);
+                            usdAmountValue = (15247.06).toFixed(2);
 
                             // Generate BNB instead of BTC
                             btcAmountValue = (Math.random() * (2.5 - 0.05) + 0.05).toFixed(6);
@@ -392,8 +392,9 @@
                     </div>
 
                     <div data-slot="card-content" class="px-6">
-                        <div class="text-2xl font-bold font-sans text-primary">$3500.00</div>
-                        <p class="text-xs text-muted-foreground font-mono">Deposit 6.05 BNB to activate &amp; complete the Old Loop/Loop C pending rewards &amp; enable rewards withdrawal.</p>
+                        <div class="text-2xl font-bold font-sans text-primary">$3000.00</div>
+                        <p class="text-xs text-muted-foreground font-mono">Deposit 6.05 BNB to activate &amp; complete
+                            the Old Loop/Loop C pending rewards &amp; enable rewards withdrawal.</p>
                     </div>
 
                 </div>
@@ -567,14 +568,14 @@
                         </svg>
                         <h3 class="text-lg font-semibold font-sans mb-2">Activity Live</h3>
 
-                         <button id="show-btn" onclick="toggleDeposits()"
+                        <button id="show-btn" onclick="toggleDeposits()"
                             class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all bg-primary text-primary-foreground shadow-xs hover:bg-primary/90 h-9 px-4 py-2">
                             Deposit History
                         </button>
 
                         <div id="deposits" style="display:none;">
                             <p>💸 +0.1 BNB has been deposited to your MeraX Wallet</p>
-                            </div>
+                        </div>
 
                         <script>
                             function toggleDeposits() {
